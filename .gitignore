@@ -32,12 +32,6 @@ desktop.ini
 *.tmp
 *.bak
 
-# Model weights and checkpoints
-weights/
-*.pt
-*.pth
-*.onnx
-
 # Training outputs
 runs/
 checkpoints/
