@@ -1,6 +1,6 @@
-streamlit
-torch
-torchvision
-numpy
-opencv-python-headless
-Pillow
+streamlit>=1.36,<2
+torch>=2.2
+torchvision>=0.17
+numpy>=1.26
+opencv-python-headless>=4.8
+Pillow>=10
